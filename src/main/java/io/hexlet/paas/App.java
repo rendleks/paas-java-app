@@ -9,7 +9,7 @@ import javax.sql.DataSource;
 
 /** Учебное приложение курса «Деплой на PaaS»: HTTP-контракт общий для всех стеков. */
 public final class App {
-  private static final String HEADING = "Привет от Хекслета!";
+    private static final String HEADING = "Привет от Хекслета! Новая версия.";;
   private static final String DEFAULT_MESSAGE = "Hello, PaaS!";
   private static final String ERROR_TEXT = "Oops! Something went wrong!";
   private static final String HTML = "text/html; charset=utf-8";
